@@ -1,0 +1,14 @@
+test_analog (test_core.CoreTests.test_analog) ... ok
+test_buy_and_share (test_core.CoreTests.test_buy_and_share) ... ok
+test_careers (test_core.CoreTests.test_careers) ... ok
+test_clock_match (test_core.CoreTests.test_clock_match) ... ok
+test_fixed_clock (test_core.CoreTests.test_fixed_clock) ... ok
+test_goal (test_core.CoreTests.test_goal) ... ok
+test_history (test_core.CoreTests.test_history) ... ok
+test_loan (test_core.CoreTests.test_loan) ... ok
+test_teams (test_core.CoreTests.test_teams) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.020s
+
+OK

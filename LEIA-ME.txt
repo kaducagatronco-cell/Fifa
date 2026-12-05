@@ -1,0 +1,14 @@
+FOOTBALL PRO 3D — MEGA UPDATE / BUILD 01 (experimental)
+Windows 10/11 | Python 3.12 64 bits | Ursina + Panda3D
+
+Extraia todos os arquivos, abra Jogar_Windows.bat. Internet na primeira execução para as dependências. Não há APK. O jogo usa o mesmo arquivo de progresso da versão 3D anterior (~/.footballpro3d2026.json). Faça uma cópia antes de testar. O histórico também é registrado em SQLite.
+
+WASD/setas: mover; J: passe; K: chute; L: passe alto; I: profundidade; R+K: chute colocado; Ctrl: proteção; E: desarme; Q: trocar atleta; Shift: corrida; C: câmera; Esc: pausa; M: sair durante pausa; F11: tela cheia (motor).
+Controle compatível SDL2: analógico esquerdo, A/X passe, B/círculo chute, X/quadrado passe alto/desarme, Y/triângulo profundidade, RT/R2 correr, LT/L2 proteger, LB/L1 trocar, RB/R1 + chute colocado, Start pausa, Back câmera. D-pad e A/X nos menus. Mapeamento e vibração dependem do driver e não foram testados em dispositivo real.
+
+Novidades: menus em verde/escuro e gradiente, textos independentes do tamanho do botão; 48 seleções com 864 atletas fictícios (não são elencos oficiais); física fixa 60 Hz; força analógica proporcional; seis dificuldades, estilos Arcade/Simulação básicos, gramado seco/molhado; três configurações modulares de estádio; 40 efeitos sintetizados, 300 frases sintetizadas PT-BR com eSpeak (4 categorias), 5 faixas anteriores; histórico e conquistas; ajuste FPS, zona morta, zoom, narração e vibração. Mantém módulos anteriores de carreiras, mercado, banco, copa, liga e LAN 1v1 por IP.
+
+Ainda pendentes: integração dos modelos Quaternius (não foi possível baixar neste ambiente), estádios de terceiros, elencos reais e clubes, muitas das 265 funções, qualidade gráfica final, narração natural e espacial, Android, LAN avançada, remapeamento, testes gráficos e de desempenho. Esta é uma build inicial, não a versão definitiva. Os modelos 3D ainda são geométricos. Nenhum recurso pago ou imagem da EA foi incluído.
+
+Referências de recursos gratuitos para etapa futura (não incluídos): https://quaternius.com/packs/universalbasecharacters.html e https://3dassets.dev/packs/football-soccer-club-grounds (CC0 segundo as páginas dos autores).
+TESTES.txt registra os testes de lógica executados. Não foi possível executar Ursina/Panda3D/Pygame neste ambiente. Os arquivos Python foram compilados para verificar sintaxe, o que não garante funcionamento visual.
